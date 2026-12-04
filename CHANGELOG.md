@@ -1,4 +1,4 @@
-# Unreleased
+# 0.1.2+1
 
 - **Breaking:** Raised the minimum Dart SDK to 3.14.0
 - Widgets now import Flutter's Material library through the `material_ui` package (`^1.11.1`)
