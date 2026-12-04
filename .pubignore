@@ -1,0 +1,52 @@
+# Used by `dart pub publish` instead of .gitignore.
+# Mirrors .gitignore, except that generated *.g.dart and *.freezed.dart
+# files are kept: the published package needs them to compile.
+# Run `dart run build_runner build --delete-conflicting-outputs` before publishing.
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VSCode related
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+pubspec.lock
+
+# Web related
+lib/generated_plugin_registrant.dart
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Test related
+coverage
+
+# Repo tooling, not part of the package
+package.json
+.github/
